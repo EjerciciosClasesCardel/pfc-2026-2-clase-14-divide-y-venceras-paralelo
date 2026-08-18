@@ -1,4 +1,4 @@
-# Clase 14 — Divide y vencerás paralelo
+# Ejercicio 14 — Divide y vencerás paralelo
 
 Fundamentos de Programación Funcional y Concurrente
 Escuela de Ingeniería de Sistemas y Computación, Universidad del Valle
