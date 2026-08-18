@@ -62,13 +62,11 @@ usando el enfoque de **divide y vencerás por profundidad y umbral**:
 **Requisito:** usar `parallel` de `common._` en la rama recursiva.  
 Sin `parallel`, el ejercicio no cuenta.
 
-### Pruebas
+### Lo que comprueban las pruebas
 
-Implementar en `Ejercicio1Test.scala` al menos **3 pruebas** que verifiquen:
-
-1. Que el resultado es equivalente al de `quickSortSec` para el mismo arreglo.
-2. Que `quickSortPar` con `profMax = 0` produce el mismo resultado que `quickSortSec`.
-3. Un caso con elementos repetidos.
+Las de `Ejercicio1Test.scala` verifican que el resultado coincide con el de
+`quickSortSec`, que con `profMax = 0` la versión paralela sigue ordenando
+bien, y que los elementos repetidos no se pierden ni se duplican.
 
 ---
 
